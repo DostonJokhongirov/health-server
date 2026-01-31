@@ -1,0 +1,16 @@
+{
+  "name": "health-server",
+  "version": "1.0.0",
+  "description": "health check server API",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "node",
+    "http"
+  ],
+  "author": "Doston Jokhongirov",
+  "license": "ISC",
+  "type": "module"
+}
